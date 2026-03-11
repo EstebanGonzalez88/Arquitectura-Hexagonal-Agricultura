@@ -1,0 +1,2 @@
+Evento: siembra_creada | Cultivo: Maiz | Hectareas: 10 | Fecha: 2026-03-10
+Evento: siembra_creada | Cultivo: Cotton | Hectareas: 20 | Fecha: 2026-03-11
